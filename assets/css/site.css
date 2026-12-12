@@ -107,3 +107,6 @@ span[style*="background:#96fa04"]{-webkit-box-decoration-break:clone;box-decorat
  article[style*="flex:1 1 200px"]>div[style*="padding:18px 20px"]{padding:14px 14px 16px !important}
  article[style*="flex:1 1 200px"] p{font-size:13px !important}
 }
+@media (max-width:600px){
+ #top span[aria-hidden="true"][style*="width:1px;height:36px"]{display:none}
+}
