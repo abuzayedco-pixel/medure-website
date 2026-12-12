@@ -110,3 +110,34 @@ span[style*="background:#96fa04"]{-webkit-box-decoration-break:clone;box-decorat
 @media (max-width:600px){
  #top span[aria-hidden="true"][style*="width:1px;height:36px"]{display:none}
 }
+/* home banner: stats panel and photo frame */
+.hero-stats{margin-top:44px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.12);border-radius:20px;max-width:600px}
+.hs{display:flex;flex-direction:column;justify-content:center;gap:8px;padding:18px 22px;color:#fff;text-decoration:none;min-width:0}
+.hs+.hs{border-inline-start:1px solid rgba(255,255,255,.12)}
+.hs-v{display:flex;align-items:center;gap:10px;font-size:30px;font-weight:900;line-height:1;color:#96fa04}
+.hs-v svg{width:84px;height:auto;flex:none}
+.hs-l{font-size:13px;font-weight:700;color:#cfd5ea;line-height:1.3}
+.hs img{height:34px;width:auto;align-self:flex-start;display:block}
+.hs-link{color:#96fa04}
+a.hs:hover .hs-link{text-decoration:underline;text-underline-offset:3px}
+.hero-frame{position:absolute;inset:0;border:1.5px solid rgba(150,250,4,.55);border-radius:276px 276px 44px 44px;pointer-events:none}
+@media (max-width:820px){
+ .hero-stats{margin-top:32px}
+ .hs{padding:14px 12px;gap:6px}
+ .hs-v{flex-direction:column;align-items:flex-start;gap:6px;font-size:26px}
+ .hs-v svg{width:70px}
+ .hs-l{font-size:12px}
+ .hs img{height:28px}
+}
+/* Arabic header on laptops: keep it on one line */
+@media (min-width:821px) and (max-width:1420px){
+ html[lang=ar] header .main-nav{gap:6px 16px !important;font-size:14.5px !important}
+ html[lang=ar] header a[aria-label]>span{display:none}
+}
+/* small laptops / tablets landscape: header on one line */
+@media (min-width:821px) and (max-width:1180px){
+ header img[src*="mih-logo"]{display:none}
+ header .main-nav{gap:6px 16px !important;font-size:14.5px !important}
+ header a[href*="wa.me"]{font-size:0 !important;padding:0 !important;width:46px;justify-content:center}
+ header a[href*="wa.me"] svg{width:20px;height:20px}
+}
