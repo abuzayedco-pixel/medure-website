@@ -1,0 +1,14 @@
+# Apache hosting: send old page addresses to the new pages (keeps Google rankings)
+Redirect 301 /index.html /
+Redirect 301 /about.html /
+Redirect 301 /ayurvedatreatments.html /ayurveda/
+Redirect 301 /dentaltreatments.html /dental/
+Redirect 301 /physiotherapy.html /physiotherapy/
+Redirect 301 /gallery.html /stay/
+Redirect 301 /testimonials.html /
+Redirect 301 /contact.html /contact/
+Redirect 301 /blog.html /
+Redirect 301 /blog-single.html /
+Redirect 301 /services.html /
+Redirect 301 /portfolio.html /
+Redirect 301 /404.html /
