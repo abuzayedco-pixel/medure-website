@@ -141,3 +141,12 @@ a.hs:hover .hs-link{text-decoration:underline;text-underline-offset:3px}
  header a[href*="wa.me"]{font-size:0 !important;padding:0 !important;width:46px;justify-content:center}
  header a[href*="wa.me"] svg{width:20px;height:20px}
 }
+/* patient story video pop-up */
+.yt-dialog{border:0;padding:0;background:transparent;width:min(960px,94vw);max-width:none;overflow:visible}
+.yt-dialog::backdrop{background:rgba(0,8,45,.88)}
+.yt-frame{aspect-ratio:16/9;background:#000;border-radius:18px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.yt-frame iframe{width:100%;height:100%;border:0;display:block}
+.yt-close{position:absolute;top:-56px;inset-inline-end:0;width:46px;height:46px;border:0;border-radius:50%;background:#96fa04;color:#000d44;font-size:30px;line-height:1;font-weight:900;cursor:pointer}
+.yt-close:focus-visible,.yt-out:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.yt-out{display:inline-block;margin-top:14px;color:#cfd5ea;font-weight:800;font-size:15px}
+a[data-yt]{cursor:pointer}
