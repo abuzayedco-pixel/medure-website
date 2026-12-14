@@ -72,7 +72,6 @@ Search the project (Ctrl+Shift+F) for `[` and `REPLACE_`:
 | `[PAYMENT METHODS]`, `[CONFIRM: medical visa …]` | Packages FAQ |
 | `[ADD TEAM PHOTOS AND NAMES]` | Doctors page |
 | `REPLACE_WITH_FORM_ENDPOINT` | Booking form `action`. Use Formspree, Netlify Forms, Google Apps Script or your own backend |
-| "Doctor photo" / "Google Map embed" boxes | Add Dr Amrutha's photo and the Google Maps `<iframe>` (Contact page) |
 
 Also replace the stock dental and physiotherapy photos (`dental-clinic.jpg`, `physiotherapy-rehab.jpg`) with real ones from the clinic.
 
