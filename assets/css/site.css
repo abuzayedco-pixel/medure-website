@@ -150,3 +150,8 @@ a.hs:hover .hs-link{text-decoration:underline;text-underline-offset:3px}
 .yt-close:focus-visible,.yt-out:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .yt-out{display:inline-block;margin-top:14px;color:#cfd5ea;font-weight:800;font-size:15px}
 a[data-yt]{cursor:pointer}
+/* doctor cards: same size on desktop, four per row, last row centred */
+@media (min-width:821px){
+ article[style*="flex:1 1 200px"]{flex:0 1 calc(25% - 16.5px) !important}
+ div:has(>article[style*="flex:1 1 200px"]){justify-content:center}
+}
