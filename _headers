@@ -1,0 +1,13 @@
+# Cloudflare: keep the test address out of Google
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+# Faster repeat visits
+/assets/img/*
+  Cache-Control: public, max-age=2592000
+/assets/og/*
+  Cache-Control: public, max-age=2592000
+/assets/css/*
+  Cache-Control: public, max-age=3600
+/assets/js/*
+  Cache-Control: public, max-age=3600

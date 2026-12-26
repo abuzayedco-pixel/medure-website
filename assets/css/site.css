@@ -155,3 +155,108 @@ a[data-yt]{cursor:pointer}
  article[style*="flex:1 1 200px"]{flex:0 1 calc(25% - 16.5px) !important}
  div:has(>article[style*="flex:1 1 200px"]){justify-content:center}
 }
+/* menu with Home and About */
+.main-nav a{white-space:nowrap}
+@media (min-width:821px) and (max-width:1420px){html header .main-nav,html[lang=ar] header .main-nav{gap:6px 14px !important;font-size:14px !important}}
+@media (min-width:821px) and (max-width:1279px){header img[src*="mih-logo"]{display:none}}
+/* call to action that fills the last row of doctors */
+.docs-row{display:flex;flex-wrap:wrap;gap:22px;margin-top:36px}
+.doc-cta{flex:1 1 50%;min-width:0;background:#000d44;color:#fff;border-radius:24px;padding:34px;display:flex;flex-direction:column;gap:14px}
+.doc-cta h3{margin:0;font-size:28px;line-height:1.25;font-weight:900}
+.doc-cta p{margin:0;font-size:16px;line-height:1.6;color:#cfd5ea;font-weight:600}
+.doc-btns{display:flex;flex-wrap:wrap;gap:10px}
+.offer-strip{display:flex;gap:14px;overflow-x:auto;margin-top:auto;padding:12px 2px;scroll-snap-type:x proximity;scrollbar-color:#96fa04 transparent;scrollbar-width:thin}
+.offer-strip a{flex:0 0 156px;scroll-snap-align:start;color:#fff;text-decoration:none;display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.35}
+.offer-strip img{width:156px;height:195px;object-fit:cover;border-radius:14px;display:block}
+.offer-strip .duo{margin-top:auto;color:#96fa04;font-weight:900;font-size:17px}
+@media (max-width:820px){.doc-cta{flex:1 1 calc(50% - 11px);padding:18px 14px;border-radius:24px}.doc-cta h3{font-size:19px}.doc-cta p{font-size:13.5px}.offer-strip{display:none}.doc-btns{flex-direction:column;margin-top:auto}.doc-cta .btn{min-height:46px;font-size:14px !important;padding:0 10px;gap:6px;justify-content:center;text-align:center}.doc-cta .wa-i{width:17px;height:17px}}
+/* Fly to Heal and Tabibi Ya Habibi */
+.hero-pro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:660px;margin-top:40px}
+.hero-pro .hs{justify-content:space-between;gap:12px;padding:18px;border:1px solid rgba(255,255,255,.18);border-radius:20px;background:rgba(255,255,255,.045)}
+.hero-pro .hs-v{flex-direction:column;align-items:flex-start;gap:10px;font-size:44px}
+.hero-pro .hs-l{font-size:15px;font-weight:800;color:#fff}
+.hero-pro a{display:flex;flex-direction:column;justify-content:space-between;gap:16px;padding:18px;border:1px solid rgba(150,250,4,.45);border-radius:20px;background:rgba(255,255,255,.045);color:#fff;text-decoration:none;min-width:0}
+.hero-pro a:hover{border-color:#96fa04;background:rgba(255,255,255,.09);color:#fff}
+.hero-pro img{height:66px;width:auto;max-width:100%;object-fit:contain;align-self:flex-start;display:block}
+.hero-pro a+a img{height:auto;width:200px;margin-block:auto}
+.hero-pro a span{font-size:14px;line-height:1.45;font-weight:600;color:#cfd5ea}
+.hero-pro b{display:block;font-size:17px;font-weight:900;color:#96fa04}
+.fly-h{margin:52px 0 20px;font-size:27px;font-weight:900}
+.fly-offers{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px}
+.fly-offers a{display:flex;flex-direction:column;gap:8px;color:#fff;text-decoration:none;font-size:15px;line-height:1.35}
+.fly-offers a:hover b{text-decoration:underline;text-underline-offset:3px}
+.fly-offers img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:16px;display:block}
+.fly-offers .duo{margin-top:auto;color:#96fa04;font-weight:900;font-size:19px}
+.tabibi{background:#00082d;color:#fff;padding:96px 0;scroll-margin-top:0}
+.tabibi .eyebrow{color:#96fa04}.tabibi .h2{color:#fff}.tabibi .lead{color:#cfd5ea}
+.tb-top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:center}
+.tb-logo img{width:100%;max-width:440px;height:auto;display:block}
+.tb-ticks{margin-top:26px}
+.tb-fb{margin-top:64px;padding-top:44px;border-top:1px solid rgba(255,255,255,.14)}
+.tb-fh{display:flex;flex-wrap:wrap;gap:10px 24px;align-items:baseline;justify-content:space-between;margin-bottom:24px}
+.tb-fh h3{margin:0;font-size:30px;line-height:1.3;font-weight:900}
+.tb-fh a{color:#fff;font-weight:800;text-underline-offset:5px;text-decoration-color:#96fa04;text-decoration-thickness:3px}
+.tb-soc{display:flex;flex-wrap:wrap;gap:10px 28px}
+.tb-vids{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.tb-vids>a{color:#fff;text-decoration:none;display:block}
+.tb-th{position:relative;display:block;aspect-ratio:16/9;border-radius:22px;overflow:hidden;background:#000d44;margin-bottom:14px}
+.tb-th img{width:100%;height:100%;object-fit:cover;opacity:.6;display:block}
+.tb-play{position:absolute;inset:0;margin:auto;width:70px;height:70px;border-radius:50%;background:#96fa04;display:flex;align-items:center;justify-content:center}
+.tb-vids b{display:block;font-size:17px;font-weight:800}
+.tb-vids i{font-style:normal;font-size:14px;font-weight:600;color:#cfd5ea}
+.tabibi.slim{padding:44px 0}
+.slim .wrap{display:flex;flex-wrap:wrap;gap:24px 44px;align-items:center;justify-content:space-between}
+.slim img{width:230px;height:auto;display:block}.slim p{flex:1 1 320px;margin:0;font-size:18px;line-height:1.6;font-weight:700}
+.hero-pro a:focus-visible,.fly-offers a:focus-visible,.tb-vids a:focus-visible,.tb-fh a:focus-visible{outline:3px solid #96fa04;outline-offset:3px}
+@media (max-width:900px){.tb-top{grid-template-columns:1fr;gap:32px}.tb-logo img{max-width:300px}.fly-offers{display:flex;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:12px;scrollbar-color:#96fa04 transparent;scrollbar-width:thin}.fly-offers a{flex:0 0 160px;scroll-snap-align:start}}
+@media (max-width:640px){.tabibi{padding:64px 0}.tb-vids{grid-template-columns:1fr}.hero-pro{gap:8px;margin-top:30px}.hero-pro a,.hero-pro .hs{padding:12px 10px;border-radius:16px}.hero-pro .hs+a,.hero-pro a+a{border-inline-start:1px solid rgba(150,250,4,.45)}.hero-pro .hs-v{font-size:32px}.hero-pro .hs-l{font-size:13px}.hero-pro img{height:46px}.hero-pro a+a img{width:100%;max-width:150px}.hero-pro b{font-size:13px}.hero-pro a span{font-size:11.5px}}
+/* regular price, then offer price */
+.duo{display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.duo s{color:#cfd5ea;font-size:15px;font-weight:700}
+.duo strong{color:#96fa04;font-weight:900}
+.fly-offers .duo strong{font-size:21px}
+/* the three banner boxes share one layout: picture area, heading, text */
+.hero-pro a,.hero-pro .hs{justify-content:flex-start;gap:16px}
+.hero-pro a img,.hero-pro a+a img{height:66px;width:100%;object-fit:contain;object-position:left center;margin:0}
+[dir=rtl] .hero-pro a img{object-position:right center}
+.hero-pro .hs-v{height:66px;justify-content:center;gap:8px;font-size:40px}
+.hero-pro .hs-t{font-size:14px;line-height:1.45;font-weight:600;color:#cfd5ea}
+@media (max-width:640px){.hero-pro a,.hero-pro .hs{gap:12px}.hero-pro a img,.hero-pro a+a img{height:46px;max-width:none}.hero-pro .hs-v{height:46px;font-size:28px;gap:5px}.hero-pro .hs-t{font-size:11.5px}.hero-pro b{min-height:2.9em}}
+/* offers, link cards, WhatsApp button, new page parts */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.fine{margin:26px 0 0;font-size:14.5px;line-height:1.6;color:#4a5378;font-weight:600}
+.sec.note{padding:0 0 64px}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:22px;margin-top:36px}
+.offer{background:#fff;border:1px solid #e1e5f1;border-radius:24px;overflow:hidden;display:flex;flex-direction:column;scroll-margin-top:20px}
+.offer>img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.offer-b{padding:24px;display:flex;flex-direction:column;gap:12px;flex:1}
+.offer-t{margin:0;font-size:13.5px;font-weight:900;color:#3d6b00}
+.offer h3{margin:0;font-size:22px;line-height:1.25;font-weight:900}
+.offer ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:7px;font-size:15px;line-height:1.5;font-weight:600;color:#4a5378}
+.offer li{position:relative;padding-inline-start:22px}
+.offer li::before{content:"✓";position:absolute;inset-inline-start:0;color:#3d6b00;font-weight:900}
+.price{margin:auto 0 0;padding-top:10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.price s{font-size:18px;color:#5b6486;font-weight:700}
+.price b{font-size:32px;line-height:1;font-weight:900}
+.price i{font-style:normal;font-size:13px;font-weight:900;background:#96fa04;border-radius:999px;padding:4px 12px}
+.offer .btn{justify-content:center}
+.card-l{display:flex;flex-direction:column;text-decoration:none;color:#000d44;transition:transform .15s}
+.card-l:hover{transform:translateY(-3px);color:#000d44}
+.card-l .more{margin-top:auto;padding-top:14px;font-size:15px;font-weight:900;color:#3d6b00}
+.g3{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}
+@media (min-width:1100px){.g4{grid-template-columns:repeat(4,1fr)}}
+@media (min-width:700px){.g2{grid-template-columns:1fr 1fr}}
+.para+.para{margin-top:14px}
+.links{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 0}
+.links a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:1.5px solid #000d44;border-radius:999px;font-weight:800;font-size:15px;text-decoration:none}
+.links a:hover{background:#000d44;color:#fff}
+.hero-leaf{position:absolute;inset-inline-start:-90px;bottom:-140px;width:340px;opacity:.06;pointer-events:none}
+.on-white article,.on-white details{background:#f3f5fb !important}
+.on-grey article{background:#fff !important}
+.wa-i{flex:none;display:block}
+.wa-float{position:fixed;inset-inline-end:24px;bottom:24px;z-index:49;width:62px;height:62px;border-radius:50%;background:#25d366;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 10px 28px rgba(0,8,45,.35);transition:transform .15s}
+.wa-float:hover{color:#fff;transform:scale(1.07)}
+.wa-float:focus-visible,.card-l:focus-visible,.btn:focus-visible,.links a:focus-visible{outline:3px solid #3d6b00;outline-offset:3px}
+.mob-bar a{gap:8px}
+@media (max-width:820px){.wa-float{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card-l,.wa-float{transition:none}}

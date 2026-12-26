@@ -16,6 +16,10 @@ Plain HTML and CSS, with no build step and no framework. It can be hosted anywhe
 | `/doctors/` | `/ar/doctors/` | Doctors |
 | `/stay/` | `/ar/stay/` | Rooms & stay |
 | `/contact/` | `/ar/contact/` | Contact, booking form, FAQ |
+| `/about/` | `/ar/about/` | About us: doctor-owned hospital |
+| `/kottakkal-ayurveda/` | `/ar/kottakkal-ayurveda/` | Kottakkal Ayurveda and healthcare guide |
+| `/international-patients/` | `/ar/international-patients/` | Medical visa, airport pick-up, planning |
+| `/changuvetty/` | `/ar/changuvetty/` | What is near the hospital (Changuvetty, Kottakkal) |
 
 Every page links to its twin in the other language (the "EN | العربية" switch in the top bar and the link in the footer).
 
@@ -27,8 +31,10 @@ index.html              English home
 ar/index.html           Arabic home
 ar/<page>/index.html    Arabic inner pages
 assets/css/site.css     Shared styles
+assets/og/              Social share images, 1200 x 630, one per page
+assets/js/              Video pop-up, WhatsApp booking form
 assets/img/             Logos, photos, doctor portraits, favicon
-sitemap.xml             All 18 URLs with en/ar hreflang pairs
+sitemap.xml             All 26 URLs with en/ar hreflang pairs
 robots.txt
 .htaccess               301 redirects from the old site's pages (Apache hosting only)
 ```
@@ -56,22 +62,20 @@ git push -u origin main
 
 To host on **GitHub Pages**, go to the repo's Settings, then Pages, then Deploy from branch, and pick `main` / root. Then add the custom domain `medurehospital.com`.
 
-## Before going live: replace these placeholders
+## Before going live
 
-Search the project (Ctrl+Shift+F) for `[` and `REPLACE_`:
+Still needed from the team:
 
-| Placeholder | Where |
+| Item | Where |
 |---|---|
-| `[OPENING HOURS]` | Top bar, all pages |
-| `[REVIEW COUNT]`, `REPLACE_WITH_REVIEW_COUNT` | Hero rating and schema (the rating is 4.8) |
-| `[QUALIFICATION]`, `[REG NO]` | Doctor cards (needed under medical advertising rules) |
-| `[OMR] / [AED]` | Recharge package prices |
-| `[AIRPORT PICK-UP]`, `[AIRPORT PICK-UP DETAILS]`, `[DISTANCE]` | Packages, FAQ |
-| `[RESPONSE TIME]` | Contact section |
-| `[ROOM FEATURES]`, `[WI-FI / PARKING / LAUNDRY: confirm]` | Stay page |
-| `[PAYMENT METHODS]`, `[CONFIRM: medical visa …]` | Packages FAQ |
-| `[ADD TEAM PHOTOS AND NAMES]` | Doctors page |
-| `REPLACE_WITH_FORM_ENDPOINT` | Booking form `action`. Use Formspree, Netlify Forms, Google Apps Script or your own backend |
+| Registration numbers: Dr Muhammed Anas, Dr Syam Chandran C, Dr Mohamed Sabir, Dr Fathima Rinsha | Search for `Reg. No. to be updated` and `رقم التسجيل قيد التحديث` (Home, Doctors, Dental) |
+| Languages: Dr Muhammed Anas, Dr Syam Chandran C | Doctor cards |
+| Recharge 7, Recharge 14 and Rehab Stay prices (OMR / AED) | Search for `On request` and `عند الطلب` (Home, Packages) |
+| Winter offer end date | Packages and Home, section `#winter-offers` |
+
+Winter offers show the poster price as the offer price, with a regular price 20% higher crossed out.
+
+The booking form opens WhatsApp (+91 99471 11300) with the details filled in (`assets/js/site.js`). No form server is needed.
 
 Also replace the stock dental and physiotherapy photos (`dental-clinic.jpg`, `physiotherapy-rehab.jpg`) with real ones from the clinic.
 

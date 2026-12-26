@@ -2,3 +2,5 @@
 Thumbs.db
 .vscode/
 node_modules/
+# original poster files; the site uses assets/img/offer-*.jpg
+packages/*.jpeg

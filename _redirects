@@ -1,0 +1,12 @@
+# Cloudflare: send old page addresses to the new pages (same list as .htaccess)
+/about.html /about/ 301
+/ayurvedatreatments.html /ayurveda/ 301
+/dentaltreatments.html /dental/ 301
+/physiotherapy.html /physiotherapy/ 301
+/gallery.html /stay/ 301
+/testimonials.html / 301
+/contact.html /contact/ 301
+/blog.html / 301
+/blog-single.html / 301
+/services.html / 301
+/portfolio.html / 301
