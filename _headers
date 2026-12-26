@@ -1,5 +1,5 @@
 # Cloudflare: keep the test address out of Google
-https://:project.pages.dev/*
+https://medure-website.abuzayedco.workers.dev/*
   X-Robots-Tag: noindex
 
 # Faster repeat visits
